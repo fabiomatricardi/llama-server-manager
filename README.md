@@ -6,6 +6,9 @@ A standalone Windows desktop application for managing two [llama.cpp](https://gi
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)
 
+
+<img src="https://github.com/fabiomatricardi/llama-server-manager/blob/main/app001.png" width=900>
+
 ## Features
 
 - **Dual Instance Management** — Run separate LLM and Embedding servers with independent configurations
@@ -90,6 +93,9 @@ Server configurations are stored in `config.json` in the application root:
     }
 }
 ```
+
+<img src="https://github.com/fabiomatricardi/llama-server-manager/blob/main/app002.png" width=900>
+
 
 ### Configuration Fields
 
