@@ -1,0 +1,18 @@
+{
+    "llm": {
+        "model_path": "models/granite-4.1-3b-Q6_K.gguf",
+        "port": "11434",
+        "alias": "granite3b",
+        "threads": "1",
+        "gpu_layers": "99",
+        "extra_flags": "-c 65536 -ctk q4_0 -ctv q4_0 --jinja --mmap -fa on"
+    },
+    "embedding": {
+        "model_path": "models/granite-embedding-97M-multilingual-r2-Q6_K.gguf",
+        "port": "11433",
+        "alias": "embedding",
+        "threads": "2",
+        "gpu_layers": "0",
+        "extra_flags": "--embedding -c 4192 --mmap"
+    }
+}
